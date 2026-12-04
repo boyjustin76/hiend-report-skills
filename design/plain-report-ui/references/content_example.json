@@ -1,0 +1,50 @@
+{
+ "title": "AX 세션 — 찬성·반대를 합친 판",
+ "meta": "사내 전용 · 2026-11-20 · 서브2 · 읽는 분: 이정찬 님(세션 주최) · 목적: 실 AX 세션을 어떻게 열지 정하기 위해 ‘잘 됐다는 근거’와 ‘삐끗한다는 근거’를 한자리에 놓기",
+ "question": "가장 적은 권한(막내·계약직)으로 실 전체의 일하는 방식에 손대는 자리에서, 무엇을 빌려 오고 무엇을 피해야 하나?[[jc]]",
+ "answer": "찬성 쪽은 ‘같이 해 보기·보여 주기·질문 3개’가 잘 됐다고 합니다.[[atl,figma,openai]] 반대 쪽은 같은 행동이 **먼저 나서는 낮은 직급**에게서 나오면 위협으로 읽힌다고 합니다.[[harari,burris,yin]] 그래서 합친 안은 **“부탁받고, 여쭤보고, 실장님이 맡긴 일로”**입니다.[[brooks,dutton,jc]][[?]]",
+ "pros": ["**같이 해 보기** — 실제 일 하나로 15분[[atl]]", "**망친 것도 보여 주기** — 완성본만 보이면 위축[[figma]]", "**질문 3개** — 막히는 곳·오래 하는 일·기다리는 일[[openai]]"],
+ "cons": ["**먼저 돕기** — 받는 사람이 위협을 느낌[[harari,arx]]", "**바꾸자는 말** — 낮은 평가로 돌아옴[[burris]]", "**AI 쓰는 티** — 게으르다는 평가[[reif]]"],
+ "mix": ["**묻기부터** — 조언을 구하면 더 유능해 보임[[brooks]]", "**정해진 목표에 붙이기** — 합의된 목표에 묶으면 성공이 많음[[dutton]]", "**부탁받은 일만** — 주고받는 모양이면 위협이 줄어듦[[harari2]]"],
+ "blind_spot": "찬성 쪽 사례는 대부분 CEO·팀 리더·도구 회사가 쓴 글이라, 권한 있는 사람의 경험이었습니다.[[prev]][[?]]",
+ "org": {
+  "title": "1. 우리 실 모양 — 맞나요?",
+  "intro": "아래는 확인을 여쭙는 문장입니다. 채팅·메일 자료에는 ‘평가용 아님, 추정은 추정’이라는 주의사항이 붙어 있습니다.[[teams]]",
+  "head": ["자리", "조직도에서 본 분", "여쭤볼 말"],
+  "rows": [["실장님", "홍길동 실장님", "이번 세션은 실장님이 요청하신 자리로 이해했는데 맞나요?[[jc]]"],
+           ["퍼블리싱 1팀", "김철수 팀장님 · 이영희 님", "조직도에서 이렇게 봤습니다.[[jc]] 채팅에서 다크서바이버 빌드·런칭 일이 보였는데 맞나요?[[teams]]"]],
+  "seen_title": "자료에서 보인 반복 일 — 덜어 드릴 만한가요?",
+  "seen": [["매주 개발사 빌드 공지를 손으로 쓰는 일이 보였습니다(11/2·11/10·11/17).[[teams]]", "이 일, 덜어 드릴 만한가요?"]]
+ },
+ "duel": {
+  "title": "2. 맞붙여 보기 — 찬성·반대·합친 안",
+  "intro": "같은 행동을 두고 찬성 근거와 반대 근거를 나란히 놓았습니다.[[?]]",
+  "rows": [["같이 해 보기", "팀이 자주 불평하는 일 하나를 약 15분 같이 해 보는 방식이 소개돼 있습니다.[[atl]]", "부탁받기 전에 먼저 도우면 받는 사람이 위협을 느꼈습니다.[[harari]]", "팀이 직접 고른 일만, 부탁받은 뒤에 같이 해 봅니다.[[?]]"]],
+  "more": [{"summary": "반대 근거 더 보기", "items": ["**게임 업계 분위기** — 생성형 AI가 ‘부정적’이라는 답이 52%, 아트 64%·기획 63%.[[gdc]]"]}]
+ },
+ "flow": {"title": "3. 세션 진행 안", "rows": [["5분", "**실장님**: 왜 하는지, 평가와 상관없다는 말씀 — 가능할지 여쭙니다.[[usc]][[?]]"]]},
+ "mail": {"title": "4. 사전 메일 안", "items": ["시작할 때 막히는 일은요?[[openai]]"], "note": "OpenAI 안내서의 질문을 쉬운 말로 옮긴 것입니다.[[openai]]"},
+ "asks": {"title": "5. 정해 주실 것", "items": [["사전 메일 이름", "누구 이름으로 보낼까요?[[temp,silence]][[?]]"]]},
+ "words": {"title": "6. 쓰지 않을 말", "intro": "읽는 분들이 비개발 직군이라 바꿔 씁니다.[[jc]]", "rows": [["프롬프트", "AI에게 하는 부탁 글"], ["스킬 · 템플릿", "저장해 둔 부탁 글"]]},
+ "sources": {
+  "jc": ["이정찬 11/20 채팅", null],
+  "teams": ["첨부 Teams 실 단톡 아카이브 10/27~11/20", null],
+  "openai": ["OpenAI, Identifying and scaling AI use cases (PDF)", "https://cdn.openai.com/business-guides-and-resources/identifying-and-scaling-ai-use-cases.pdf"],
+  "atl": ["Atlassian, Practice blocks for effective adoption", "https://www.atlassian.com/blog/teamwork/practice-blocks-for-effective-adoption"],
+  "figma": ["Figma 블로그, 4 team rituals that drive AI adoption", "https://www.figma.com/blog/4-team-rituals-that-drive-ai-adoption/"],
+  "gdc": ["GDC 2026 State of the Game Industry", "https://gdconf.com/article/gdc-2026-state-of-the-game-industry-reveals-impact-of-layoffs-generative-ai-and-more/"],
+  "harari": ["Harari·Parke·Marr 2022, Academy of Management Journal", "https://journals.aom.org/doi/abs/10.5465/amj.2019.0049"],
+  "harari2": ["같은 논문 요약(완화 방법), Technion 연구 DB", "https://cris.iucc.ac.il/en/publications/when-helping-hurts-helpers-anticipatory-versus-reactive-helping-h-2/"],
+  "arx": ["arXiv 2509.09309(2025), Proactive AI Adoption can be Threatening", "https://arxiv.org/abs/2509.09309"],
+  "burris": ["Burris 2012, Academy of Management Journal", "https://journals.aom.org/doi/abs/10.5465/amj.2010.0562"],
+  "yin": ["Yin 외 2024, Journal of Applied Psychology", "https://doi.org/10.1037/apl0001123"],
+  "reif": ["Reif·Larrick·Soll 2025, PNAS", "https://www.pnas.org/doi/10.1073/pnas.2426766122"],
+  "temp": ["Socio-Economic Review(OUP), 낮은 지위 집단과 발언", "https://academic.oup.com/ser/advance-article/doi/10.1093/ser/mwag044/8885839"],
+  "silence": ["고대유, 조직침묵의 원인에 관한 메타분석", "http://www.kala.kr/data/file/articlesearch/1785037176_9Ci0u53e_01_EAB3A0EB8C80EC9CA0.pdf"],
+  "usc": ["USC Marshall, AI 노하우 공유 조사", "https://www.marshall.usc.edu/news/why-are-employees-reluctant-to-disclose-ai-use-to-their-bosses"],
+  "brooks": ["Brooks·Gino·Schweitzer 2015, Management Science", "https://www.hbs.edu/ris/Publication%20Files/Advice%20Seeking_59ad2c42-54d6-4b32-8517-a99eeae0a45c.pdf"],
+  "dutton": ["Dutton·Ashford 외 2001, Moves that Matter", "https://homepages.se.edu/cvonbergen/files/2013/01/Moves-that-Matter_Issue-Selling-and-Organizational-Change.pdf"],
+  "prev": ["앞 조사 출처 목록", null]
+ },
+ "footer": "줄인 예시입니다. 전체판: 보고/발표_계획/sub2_2026-11-20_AX_하이엔드조사/AX세션_찬반통합_사내전용.html · 조사 도구(실제로 쓴 것): Tavily · Exa · arXiv · Firecrawl · Claude"
+}
